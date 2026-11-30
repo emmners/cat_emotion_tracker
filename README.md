@@ -7,5 +7,5 @@ emotion recognition model trained on [FER-2013 Kaggle Dataset](https://www.kaggl
 ## Requirements
 
 ## Authors
-Emma Jee [@emmners]
+Emma Jee [@emmners]  
 Arsheya Jaishiva [@ArsheyaJai]
