@@ -10,13 +10,13 @@ Emotion recognition model trained on [FER-2013 Kaggle Dataset](https://www.kaggl
 
 ## Executing Program
 1. Clone the repo  
-git clone <https://github.com/emmners/cat_emotion_tracker>
+`git clone <https://github.com/emmners/cat_emotion_tracker>`
 2. Navigate to repository folder  
-cd <cat_emotion_tracker>
+`cd <cat_emotion_tracker>`
 3. Install requirements located in requirements.txt  
-pip install -r requirements.txt
+`pip install -r requirements.txt`
 4. Run webcam.py in terminal  
-python webcam.py
+`python webcam.py`
 5. Press 'q' to quit program
 
 ## Files
